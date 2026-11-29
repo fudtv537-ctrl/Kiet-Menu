@@ -38,15 +38,7 @@ Kiet Menu is a rebranded fork. Original contributors and their work are acknowle
 - [ninXout](https://github.com/ninXout) ([Crystal Client](https://github.com/ninXout/Crystal-Client))
 - [prevter](https://github.com/Prevter) ([OpenHack](https://github.com/Prevter/OpenHack))
 - [maxnut](https://github.com/maxnut) ([GD Mega Overlay](https://github.com/maxnut/GDMegaOverlay))
-- [Firee](https://github.com/FireMario211) ([Prism Menu](https://github.com/FireMario211/Prism-Menu))
-- [SpaghettDev](https://github.com/SpaghettDev)
-- [hiimjustin000](https://github.com/hiimjustin000)
-- [RayDeeUx](https://github.com/RayDeeUx)
-- [iAndyHD3](https://github.com/iAndyHD3)
-- [Tech](https://github.com/TechStudent11)
-- [Uproxide](https://github.com/Uproxide)
-- [Prometheus](https://github.com/Prometheus-03)
-- [Catto](https://github.com/CattoDev/GatoBot/)
+
 
 ## License
 This project remains distributed under the **[Eclipse Public License v2.0](https://choosealicense.com/licenses/epl-2.0/)**. The license text is in [LICENSE.md](LICENSE.md).
