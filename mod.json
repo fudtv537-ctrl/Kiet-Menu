@@ -1,0 +1,55 @@
+{
+	"geode": "5.11.2",
+	"gd": {
+		"win": "2.2081",
+		"mac": "2.2081",
+		"android": "2.2081",
+		"ios": "2.2081"
+	},
+	"version": "v1.0.0-beta.5",
+	"id": "kiet.kiet-menu",
+	"name": "Kiet",
+	"api": { "include": [ "include/*.hpp" ] },
+	"tags": ["cheats", "gameplay", "utility", "customization", "interface"],
+	"developers": ["Kiet", "ninXout", "Prevter", "maxnu", "Firee", "SpaghettDev"],
+	"description": "A customizable mod menu for Geometry Dash.",
+	"incompatibilities": {
+		"prevter.openhack": {
+			"version": "*",
+			"breaking": false
+		},
+		"maxnu.gd_mega_overlay": {
+			"version": "*",
+			"breaking": false
+		},
+		"ninxout.crystal_client": {
+			"version": "*",
+			"breaking": false
+		}
+	},
+	"resources": {
+		"files": [
+			"resources/Blur/*.glsl",
+			"resources/Fonts/*.ttf",
+			"resources/Licenses/*.txt",
+			"resources/Themes/*.json"
+		],
+		"sprites": [
+			"resources/KIET-android.png"
+		]
+	},
+	"dependencies": {
+		"eclipse.ffmpeg-api": {
+			"version": ">=2.0.0",
+			"required": true
+		}
+	},
+	"settings": {
+		"reset-theme": {
+			"type": "custom:custom-btn",
+			"name": "Reset theme?",
+			"description": "Reset the theme to the default one.",
+			"default": "Reset"
+		}
+	}
+}
