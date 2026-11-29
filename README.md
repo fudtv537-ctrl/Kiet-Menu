@@ -41,4 +41,4 @@ Kiet Menu is a rebranded fork. Original contributors and their work are acknowle
 
 
 ## License
-This project remains distributed under the **[Eclipse Public License v2.0](https://choosealicense.com/licenses/epl-2.0/)**. The license text is in [LICENSE.md](LICENSE.md).
+ The license text is in [LICENSE.md](LICENSE.md).
